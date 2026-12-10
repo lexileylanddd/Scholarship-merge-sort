@@ -1,0 +1,11 @@
+# Render Blueprint: lets Render create the web service from this repo automatically.
+services:
+  - type: web
+    name: scholarship-merge-sort
+    runtime: python
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: python app.py
+    envVars:
+      - key: GRADIO_ANALYTICS_ENABLED
+        value: "False"
