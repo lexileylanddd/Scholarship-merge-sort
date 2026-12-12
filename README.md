@@ -2,8 +2,8 @@
 
 This is a Gradio app that ranks scholarship applicants by a final score using merge sort (written by hand, no built-in sorting). It shows the top N applicants as a shortlist and lets you step through every split, comparison and merge so you can see how the ranking was built.
 
-- Live app (Render): [FILL IN: your Render URL]
-- GitHub repo: [FILL IN: your GitHub repo URL]
+- Live app (Render): https://scholarship-merge-sort-l9ib.onrender.com/
+- GitHub repo: https://github.com/lexileylanddd/Scholarship-merge-sort
 
 ## Chosen Problem
 
@@ -139,8 +139,8 @@ Algorithm design (input → process → output):
 ### Locally
 
 ```bash
-git clone [FILL IN: your GitHub repo URL].git
-cd scholarship-merge-sort
+git clone https://github.com/lexileylanddd/Scholarship-merge-sort.git
+cd Scholarship-merge-sort
 python -m venv .venv
 source .venv/bin/activate          # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
@@ -177,7 +177,7 @@ python -m pytest -v
 
 ## Render Link
 
-[FILL IN: your Render URL]
+https://scholarship-merge-sort-l9ib.onrender.com/
 
 To deploy on Render: New → Web Service → connect the GitHub repo → Runtime: Python 3 → Build command: `pip install -r requirements.txt` → Start command: `python app.py` → Instance type: Free. (You can also use New → Blueprint, which reads `render.yaml`.) The app uses Render's `PORT` environment variable and listens on `0.0.0.0`, so nothing else needs to be set. On the free plan the app goes to sleep when it isn't being used, so the first load can take 30–60 seconds.
 
